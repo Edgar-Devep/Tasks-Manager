@@ -1,40 +1,31 @@
 # 🖋️ React Tasks Manager
 
-Task Manager con interfaz pulida y experiencia visual cuidada. Skeleton loaders, íconos personalizados, animaciones suaves y feedback estilizado hacen que cada interacción sea clara y atractiva. Validaciones inteligentes y modales accesibles completan una app pensada para usabilidad y estética.
+Aplicación de gestión de tareas construida con React, con interfaz pulida y experiencia visual cuidada.
 
----
+## 🌐 Demo en vivo
+[Ver Demo](https://edgar-devep.github.io/React-Tasks-Manager/)
 
-## 🚀 Demo en vivo
+## ✨ Características
+- ✅ Agregar, eliminar y completar tareas
+- 🔍 Validación de inputs para evitar tareas vacías o duplicadas
+- 💾 Persistencia de datos con localStorage
+- 🎨 Animaciones suaves e íconos personalizados
+- 📱 Diseño responsive
 
-[![Captura de pantalla de la app](https://github.com/user-attachments/assets/75d6d5be-2203-4367-a1de-bfa27efb2853)](https://edgar-devep.github.io/React-Tasks-Manager/)
+## 🛠️ Tecnologías
+![React](https://img.shields.io/badge/react-%2361DAFB.svg?style=flat&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=flat&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white)
 
-<div align="center">
+## 🚀 Instalación
+```bash
+git clone https://github.com/Edgar-Devep/React-Tasks-Manager.git
+cd React-Tasks-Manager
+npm install
+npm run dev
+```
 
-## 🧠 Características principales
-
- ✅ Agregar, eliminar y completar tareas
- 
-🧹 Validación de inputs para evitar tareas vacías o duplicadas
-
-🧩 Uso de `useLocalStorage` para persistencia de datos
-
-🎨 Estilo visual refinado con animaciones, íconos y skeleton loaders
-
-📦 Despliegue automatizado con Vite y GitHub Pages
-
----
-
-## 🛠️ Tecnologías utilizadas
-
-| Tecnología        | Uso principal                             |
-|------------------|--------------------------------------------|
-| React 19         | UI y lógica de componentes                 |
-| Vite             | Build rápido y configuración flexible      |
-| CSS              | Estilos personalizados y efectos visuales  |
-| FontAwesome      | Íconos para acciones y feedback            |
-| React Icons      | Iconografía adicional                      |
-| LocalStorage     | Persistencia de tareas                     |
-| GitHub Pages     | Hosting estático para producción           |
-
----
-</div>
+## 👨‍💻 Autor
+**Edgar Delgado**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/edgar-francisco-delgado-rivas-32526a253/)
